@@ -45,7 +45,7 @@ A mask cuts the speaker out of the room, so graphics can pass in front of and be
 | `logos` | 1 to 4 square pictures |
 | `reveal` | `at`: second at which the logos collapse into `logo` |
 
-Paths are relative to the scene list. Let the take run 0.4 s past the end of each speaker scene, because it keeps playing during the drop.
+Paths are relative to the scene list. When a graphic follows a speaker scene, let the take run 0.4 s past the end of that scene, because it keeps playing during the drop.
 
 ## Effects
 
@@ -81,6 +81,6 @@ Names are from the sound library of Instagram's Edits app. In another library, l
 | Rise into a new point | Whoosh (blow) | airy whoosh, 0.5 s | 0.14 (-17 dB) |
 | Rise in the middle of a thought | none | | |
 
-- A sound starts 0.1 s after its movement, so it lands on the fast part. The whoosh for a new point starts 0.07 s early, in the pause.
+- Menu swipe and Popup start 0.1 s after their movement, so they land on the fast part. The reveal whoosh starts with the collapse. The whoosh for a new point starts 0.07 s early, in the pause.
 - One sound at a time, each tied to something visible. About 15 in a minute suits a lively explainer; a quiet or personal video needs two or three.
 - Music: volume around 0.12 (-18 dB), 0.5 s fade in, 1.5 s fade out. Check on a phone speaker that it is still audible.
