@@ -1,0 +1,20 @@
+{
+  "name": "cutout-video-effects",
+  "version": "1.0.0",
+  "description": "Cut-out effects and matching sound cues for vertical talking-head videos.",
+  "author": {
+    "name": "Marr554",
+    "url": "https://github.com/Marr554"
+  },
+  "homepage": "https://github.com/Marr554/cutout-video-effects",
+  "repository": "https://github.com/Marr554/cutout-video-effects",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "reels",
+    "shorts",
+    "masking",
+    "transitions",
+    "sound-effects"
+  ]
+}
